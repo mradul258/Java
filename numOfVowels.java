@@ -12,3 +12,5 @@ public class numOfVowels {
         System.out.println("No. of vowels are:"+count);
     }
 }
+
+
